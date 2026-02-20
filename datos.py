@@ -5,7 +5,6 @@ from datetime import datetime
 
 from dotenv import load_dotenv
 
-# Carga variables desde .env (si existe en el directorio actual)
 load_dotenv()
 
 MONGODB_URI = os.environ.get("MONGODB_URI")
